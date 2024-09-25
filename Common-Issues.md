@@ -1,6 +1,7 @@
 **I can't see my models, they are invisible**
 - First you need to check if you have configured it correctly, follow the instructions to configure and convert the model.
-- If you are using a proxy like BungeeCord, check your proxy Floodgate config, `send-floodgate-data` should be turn on
+- If you are using a proxy like BungeeCord, check your proxy Floodgate config, `send-floodgate-data` should be turn on 
+https://geysermc.org/wiki/floodgate/setup?platform=proxy-servers
 
 **My animations are broken**
 - You need fix them manually in blockbench
